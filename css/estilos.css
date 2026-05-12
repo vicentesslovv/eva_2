@@ -1,0 +1,10 @@
+.color-fondo {
+    background-color: #d3d3d3; /* lightgray que usa el profe */
+}
+
+.mi-contenedor {
+    width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+    border: 2px solid #2e7d32;
+}
